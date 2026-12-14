@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Myntra - Fashion Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="#" class="logo" onclick="showAllProducts()">MYNTRA</a>
+
+        <nav class="nav-links">
+            <a href="#products" onclick="filterCategory('Men')">MEN</a>
+            <a href="#products" onclick="filterCategory('Women')">WOMEN</a>
+            <a href="#products" onclick="filterCategory('Kids')">KIDS</a>
+            <a href="#products" onclick="filterCategory('Home')">HOME</a>
+            <a href="#products" onclick="filterCategory('Beauty')">BEAUTY</a>
+        </nav>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for products, brands and more"
+            >
+            <button onclick="searchProducts()">Search</button>
+        </div>
+
+        <div class="nav-icons">
+
+            <div onclick="showWishlist()" class="nav-icon">
+                ♡
+                <small>Wishlist <span id="wishlistCount">0</span></small>
+            </div>
+
+            <div onclick="showBag()" class="nav-icon">
+                🛍
+                <small>Bag <span id="bagCount">0</span></small>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p>THE BIG FASHION SALE</p>
+
+            <h1>STYLE THAT<br>MAKES YOU SHINE</h1>
+
+            <h2>UP TO 70% OFF</h2>
+
+            <button onclick="showAllProducts()" class="shop-btn">
+                SHOP NOW →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORY SECTION -->
+    <section class="categories">
+
+        <h2>SHOP BY CATEGORY</h2>
+
+        <div class="category-list">
+
+            <button onclick="filterCategory('Men')">MEN</button>
+
+            <button onclick="filterCategory('Women')">WOMEN</button>
+
+            <button onclick="filterCategory('Kids')">KIDS</button>
+
+            <button onclick="filterCategory('Beauty')">BEAUTY</button>
+
+            <button onclick="filterCategory('Home')">HOME</button>
+
+            <button onclick="showAllProducts()">ALL PRODUCTS</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCT SECTION -->
+    <section class="products-section" id="products">
+
+        <h2 id="sectionTitle">DEAL OF THE DAY</h2>
+
+        <p class="subtitle">Discover your favourite styles</p>
+
+        <div class="product-grid" id="productGrid"></div>
+
+    </section>
+
+
+    <!-- SHOPPING BAG -->
+    <div class="overlay" id="bagOverlay">
+
+        <div class="side-panel">
+
+            <button class="close-btn" onclick="closeBag()">✕</button>
+
+            <h2>My Shopping Bag 🛍</h2>
+
+            <div id="bagItems"></div>
+
+            <div class="bag-total" id="totalPrice">
+                Total: ₹0
+            </div>
+
+            <button class="checkout-btn" onclick="checkout()">
+                PLACE ORDER
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- WISHLIST -->
+    <div class="overlay" id="wishlistOverlay">
+
+        <div class="side-panel">
+
+            <button class="close-btn" onclick="closeWishlist()">✕</button>
+
+            <h2>My Wishlist ♡</h2>
+
+            <div id="wishlistItems"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>MYNTRA</h3>
+
+        <p>Fashion is what you buy. Style is what you do with it.</p>
+
+        <p>© 2026 Myntra Clone | RWD Mini Project</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
